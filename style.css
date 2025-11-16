@@ -1,0 +1,45 @@
+h1 {
+    color: blue;
+    padding:30px;
+    margin: 120px;
+    border: 5px solid #000;
+    background-color: beige;
+    text-align: left;
+}
+p {
+    color: green;
+    font-size: larger;
+    margin: 0;
+    width: 100px;
+    height: 300px;
+}
+#hola {
+    color: black;
+}
+.ariante {
+    color: crimson;
+}
+pre {
+    color: blueviolet;
+}
+li {
+    color: aqua;
+}
+input {
+    color: coral;
+}
+form {
+    color: yellow;
+}
+select {
+    color: pink;
+}
+body {
+    background-color: grey;
+}
+.arriba {
+    width: 100%;
+    background-color: aliceblue;
+    height: 70px;
+    float: left;
+}
